@@ -37,7 +37,7 @@ Organisation du code :
 - les différentes sous-classes, par délégation implémentent les différents services.
 
 ## Actualité :
-- janvier 2013 : suite à la découverte d'une [faille](http://korben.info/une-faille-dans-la-freebox-v6.html) de sécurité, un nouvel attribut doit être transmis dans le header de certaines requêtes. Il s'agit de l'attribut : _X-FBX-CSRF-Token_. Cet attribut est géré par cette bibliothèque.
+- janvier 2013 : suite à la découverte d'une [faille](http://korben.info/une-faille-dans-la-freebox-v6.html) de sécurité de type CSRF, un nouvel attribut doit être transmis dans le header de certaines requêtes. Il s'agit de l'attribut : _X-FBX-CSRF-Token_. Cet attribut est géré par cette bibliothèque.
 
 ## Liens:
 - [documentation](https://github.com/mqu/mafreebox/tree/master/doc/api) originale embarquée sur le firmware de la Freebox au format HTML. Cette documentation cachée a au fil des évolutions du firmware été supprimée. Il conviendra de la convertir et de l'intégrer à ce Wiki (ou un autre).
