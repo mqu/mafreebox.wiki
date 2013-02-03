@@ -8,7 +8,7 @@ Cette Freebox est constituée de 2 boitiers :
 - un boitier multimédia comprenant un lecteur blueray et une interface DVI.
 
 ## Documentation:
-L'interface d'administration permet de gérer les fonctions suivantes réparties en modules, implémentant des fonction JSON :
+L'interface d'administration permet de gérer les fonctions suivantes réparties en modules, implémentant des fonctions JSON :
 - **Account** : account basic http authentication account.unknown
 - **DHCP** : Gestion du serveur DHCP,
 - **Download** : Gestionnaire de téléchargement ftp/http/torrent. 
@@ -20,7 +20,7 @@ L'interface d'administration permet de gérer les fonctions suivantes réparties
 - **Lan** : Fonctions permettant de configurer le réseau LAN.
 - **Lcd** : Afficheur Fonctions permettant de controler l'afficheur de la Freebox.
 - **Phone** : Gestion de la ligne téléphonique analogique et de la base DECT.
-- **Share** : Partage Windows : Fonctions permettant d'interagir avec la fonction de partage windows de la freebox.
+- **Share** : Partage Windows : Fonctions permettant d'interagir avec la fonction de partage Windows de la Freebox.
 - **Storage** : Systeme de stockage : Gestion du disque dur interne et des disques externe connectés au NAS.
 - **System** : fonctions système de la Freebox,
 - **User** : Utilisateurs : Permet de modifier les paramétres utilisateur du boîtier NAS.
