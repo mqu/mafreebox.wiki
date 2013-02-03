@@ -1,4 +1,4 @@
-Vous voici sur la page d'accueil du Wiki : Mafreebox.
+Vous voici sur la page d'accueil du Wiki : Mafreebox. Toute contribution en tout genre sera acceptée avec ma plus grande bénédiction. N'hésitez pas à cloner, github adore ca, ... moi aussi.
 
 ## Mais quezako:
 Mafreebox est une implémentation PHP de l'API JSON permettant l'accès à l'interface d'administration de la Freebox. Cette interface est accessible depuis votre domicile à l'adresse : http://mafreebox.freebox.fr/ et permet de gérer les différents éléments de la Freebox V6, dite Freebox Révolution.
@@ -22,4 +22,5 @@ L'interface d'administration permet de gérer les fonctions suivantes réparties
 - **WiFi** : Fonctions permettant de paramétrer le rÃ©seau sans-fil.
 
 ## Liens:
+- [documentation](https://github.com/mqu/mafreebox/tree/master/doc/api) originale embarquée sur le firmware de la Freebox au format HTML. Cette documentation cachée a au fil des évolutions du firmware été supprimée. Il conviendra de la convertir et de l'intégrer à ce Wiki (ou un autre).
 
