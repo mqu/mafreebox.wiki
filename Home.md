@@ -41,4 +41,5 @@ Organisation du code :
 
 ## Liens:
 - [documentation](https://github.com/mqu/mafreebox/tree/master/doc/api) originale embarquée sur le firmware de la Freebox au format HTML. Cette documentation cachée a au fil des évolutions du firmware été supprimée. Il conviendra de la convertir et de l'intégrer à ce Wiki (ou un autre).
+- [documentation originale](http://www.freebox-v6.fr/wiki/index.php?title=API) concernant l'API Freebox.
 
