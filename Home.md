@@ -1,7 +1,13 @@
-Vous voici sur la page d'accueil du Wiki : Mafreebox. Toute contribution en tout genre sera acceptée avec ma plus grande bénédiction. N'hésitez pas à cloner, github adore ca, ... moi aussi.
+Vous voici sur la page d'accueil du Wiki : Mafreebox. Toute contribution en tout genre sera acceptée avec ma plus grande bénédiction. N'hésitez pas à cloner, github adore ça, ... moi aussi.
 
 ## Mais quezako:
 Mafreebox est une implémentation PHP de l'API JSON permettant l'accès à l'interface d'administration de la Freebox. Cette interface est accessible depuis votre domicile à l'adresse : http://mafreebox.freebox.fr/ et permet de gérer les différents éléments de la Freebox V6, dite Freebox Révolution.
+
+Il est aussi possible de rendre cette interface visible depuis l'Internet, ce qui vous permettra de télé-administrer ou superviser votre Freebox depuis l'extérieur (machine virtuelle, cloud, ...).
+
+Les fonctions de téléchargement sont régulièrement utilisées pour compenser le manque de débit des lignes ADSL qui sont particulièrement assymétrique : débit très faible en upload (remontée d'information). L'idée consiste a démarrer les transferts volumineux en pleine nuit, ce qui n'encombre pas la bande passante pendant la journée. Hormis l’asynchronisme du téléchargement, cette méthode ne présente que des avantages.
+
+L'API repose principalement sur le standard [JSON](http://fr.wikipedia.org/wiki/JavaScript_Object_Notation) et facilite le développement et l’interfaçage avec les langages de développement. Cette API peut évoluer au gré des évolutions du firmware de la Freebox. Mais jusqu'à maintenant il n'y a eu que peu d'évolutions bloquantes. Nous ne pourrons garantir une pérennité que dans la mesure du possible. Nul n'est tenu à l'impossible.
 
 Cette Freebox est constituée de 2 boitiers :
 - un boitier d'accès à Internet (ADSL ou fibre). Il contient un disque dur de 250Go,
@@ -25,6 +31,9 @@ L'interface d'administration permet de gérer les fonctions suivantes réparties
 - **System** : fonctions système de la Freebox,
 - **User** : Utilisateurs : Permet de modifier les paramétres utilisateur du boîtier NAS.
 - **WiFi** : Fonctions permettant de paramétrer le rÃ©seau sans-fil.
+
+## Actualité :
+- janvier 2013 : suite à la découverte d'une [faille](http://korben.info/une-faille-dans-la-freebox-v6.html) de sécurité, un nouvel attribut doit être transmis dans le header de certaines requêtes. Il s'agit de l'attribut : _X-FBX-CSRF-Token_. Cet attribut est géré par cette bibliothèque.
 
 ## Liens:
 - [documentation](https://github.com/mqu/mafreebox/tree/master/doc/api) originale embarquée sur le firmware de la Freebox au format HTML. Cette documentation cachée a au fil des évolutions du firmware été supprimée. Il conviendra de la convertir et de l'intégrer à ce Wiki (ou un autre).
