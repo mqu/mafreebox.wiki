@@ -1,9 +1,9 @@
 Vous voici sur la page d'accueil du Wiki : Mafreebox. Toute contribution en tout genre sera acceptée avec ma plus grande bénédiction. N'hésitez pas à cloner, github adore ça, ... moi aussi.
 
 ## Mais quezako:
-Mafreebox est une implémentation PHP de l'API JSON permettant l'accès à l'interface d'administration de la Freebox. Cette interface est accessible depuis votre domicile à l'adresse : http://mafreebox.freebox.fr/ et permet de gérer les différents éléments de la Freebox V6, dite Freebox Révolution.
+Mafreebox est une implémentation PHP de l'API JSON permettant l'accès à l'interface d'administration de la Freebox. Cette interface est accessible depuis votre domicile à l'adresse : <http://mafreebox.freebox.fr/> et permet de gérer les différents éléments de la Freebox V6, dite Freebox Révolution.
 
-Il est aussi possible de rendre cette interface visible depuis l'Internet, ce qui vous permettra de télé-administrer ou superviser votre Freebox depuis l'extérieur (machine virtuelle, cloud, ...).
+Il est aussi possible de rendre cette interface visible depuis l'Internet, ce qui vous permettra de télé-administrer ou superviser votre Freebox depuis l'extérieur (machine virtuelle, cloud, ...). Généralement, l'interface sera visible avec votre adresse IP externe : http://<votre adresse IP>/
 
 Les fonctions de téléchargement sont régulièrement utilisées pour compenser le manque de débit des lignes ADSL qui sont particulièrement assymétrique : débit très faible en upload (remontée d'information). L'idée consiste a démarrer les transferts volumineux en pleine nuit, ce qui n'encombre pas la bande passante pendant la journée. Hormis l’asynchronisme du téléchargement, cette méthode ne présente que des avantages.
 
@@ -31,6 +31,10 @@ L'interface d'administration permet de gérer les fonctions suivantes réparties
 - **System** : fonctions système de la Freebox,
 - **User** : Utilisateurs : Permet de modifier les paramétres utilisateur du boîtier NAS.
 - **WiFi** : Fonctions permettant de paramétrer le rÃ©seau sans-fil.
+
+Organisation du code :
+- la classe Mafreebox assure les services de base : login, execution des requetes JSON,
+- les différentes sous-classes, par délégation implémentent les différents services.
 
 ## Actualité :
 - janvier 2013 : suite à la découverte d'une [faille](http://korben.info/une-faille-dans-la-freebox-v6.html) de sécurité, un nouvel attribut doit être transmis dans le header de certaines requêtes. Il s'agit de l'attribut : _X-FBX-CSRF-Token_. Cet attribut est géré par cette bibliothèque.
