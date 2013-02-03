@@ -1,5 +1,5 @@
 testing Wiki syntax.
 
-- [[Link]]
+- * **[[Link]]**
 - [[Test]]
 
