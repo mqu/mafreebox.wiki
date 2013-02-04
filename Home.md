@@ -30,10 +30,10 @@ L'interface d'administration permet de gérer les fonctions suivantes réparties
 - **Storage** : Systeme de stockage : Gestion du disque dur interne et des disques externe connectés au NAS.
 - **System** : fonctions système de la Freebox,
 - **User** : Utilisateurs : Permet de modifier les paramétres utilisateur du boîtier NAS.
-- **WiFi** : Fonctions permettant de paramétrer le rÃ©seau sans-fil.
+- **WiFi** : Fonctions permettant de paramétrer le réseau sans-fil.
 
 Organisation du code :
-- la classe Mafreebox assure les services de base : login, execution des requetes JSON,
+- la classe Mafreebox assure les services de base : login, execution des requêtes JSON,
 - les différentes sous-classes, par délégation implémentent les différents services.
 
 ## Actualité :
@@ -41,5 +41,6 @@ Organisation du code :
 
 ## Liens:
 - [documentation](https://github.com/mqu/mafreebox/tree/master/doc/api) originale embarquée sur le firmware de la Freebox au format HTML. Cette documentation cachée a au fil des évolutions du firmware été supprimée. Il conviendra de la convertir et de l'intégrer à ce Wiki (ou un autre).
+- la même [documentation](http://37.59.126.61/marc/github/mafreebox/doc/api/) sur un serveur Web permettant de lire plus simplement les pages au format HTML,
 - [documentation originale](http://www.freebox-v6.fr/wiki/index.php?title=API) concernant l'API Freebox.
 
