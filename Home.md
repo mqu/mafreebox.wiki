@@ -16,6 +16,7 @@ Cette Freebox est constituée de 2 boitiers :
 ## Documentation:
 L'interface d'administration permet de gérer les fonctions suivantes réparties en modules, implémentant des fonctions JSON :
 - **Account** : account basic http authentication account.unknown
+- **Conn** : informations et gestion de la connexion Internet,
 - **[[DHCP]]** : Gestion du serveur DHCP,
 - **[[Download]]** : Gestionnaire de téléchargement ftp/http/torrent. 
 - **[[Ftp]]** : gestion du serveur FTP,
