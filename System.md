@@ -8,4 +8,4 @@ Le module System permet d'obtenir des informations dites systèmes liées à la 
 - system.serial_get() : n° de série de la FB
 - system.reboot ([timeout]) : Redémarre la freebox (timeout = temps d'attente en secondes)
 - system.fw_release_get() : renvoie la version courante du firmware
-``
+```
