@@ -1,4 +1,6 @@
-**Module Phone (Téléphonie)** : Contrôle de la ligne téléphonique analogique et de la base DECT.
+**Module Phone (Téléphonie)** : 
+
+Contrôle de la ligne téléphonique analogique et de la base DECT.
 
 
 **Methodes:**
