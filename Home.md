@@ -16,9 +16,9 @@ Cette Freebox est constituée de 2 boitiers :
 ## Documentation:
 L'interface d'administration permet de gérer les fonctions suivantes réparties en modules, implémentant des fonctions JSON :
 - **Account** : account basic http authentication account.unknown
-- **DHCP** : Gestion du serveur DHCP,
-- **Download** : Gestionnaire de téléchargement ftp/http/torrent. 
-- **Ftp** : gestion du serveur FTP,
+- **[[DHCP]]** : Gestion du serveur DHCP,
+- **[[Download]]** : Gestionnaire de téléchargement ftp/http/torrent. 
+- **[[Ftp]]** : gestion du serveur FTP,
 - **Fs** : Systeme de fichiers : Fonctions permettant de lister et de gérer les fichiers du NAS.
 - **Fw** : Firewall : Fonctions permettant d'interagir avec le firewall.
 - **Igd** : UPnP IGD : Fonctions permettant de configurer l'UPnP IGD (Internet Gateway Device).
