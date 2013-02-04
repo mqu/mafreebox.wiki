@@ -1,11 +1,11 @@
 **Module DHCP**: Permet la gestion de la fonction [DHCP](http://fr.wikipedia.org/wiki/DHCP) de la Freebox.
 
 ```
-dhcp.status_get
-dhcp.leases_get
-dhcp.sleases_get
-dhcp.config_get -> params
-dhcp.config_set (params)
-dhcp.slease_add (mac, ip, comment)
-dhcp.slease_del (mac)
+dhcp.status_get : Retourne l'état du serveur dhcp
+dhcp.leases_get : Retourne la liste des baux DHCP courants. 
+dhcp.sleases_get : liste des baux statiques
+dhcp.config_get :: params : Retourne la configuration du serveur DHCP 
+dhcp.config_set (params) : Modifie la configuration du serveur DHCP selon les parametres "params"
+dhcp.slease_add (mac, ip, comment) : Ajoute un bail statique 
+dhcp.slease_del (mac) : supprime un bail statique
 ```
