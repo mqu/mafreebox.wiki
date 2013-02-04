@@ -25,10 +25,10 @@ L'interface d'administration permet de gérer les fonctions suivantes réparties
 - **IPv6** : Fonctions permettant de configurer IPv6
 - **Lan** : Fonctions permettant de configurer le réseau LAN.
 - **Lcd** : Afficheur Fonctions permettant de controler l'afficheur de la Freebox.
-- **Phone** : Gestion de la ligne téléphonique analogique et de la base DECT.
+- **[[Phone]]** : Gestion de la ligne téléphonique analogique et de la base DECT.
 - **Share** : Partage Windows : Fonctions permettant d'interagir avec la fonction de partage Windows de la Freebox.
 - **Storage** : Systeme de stockage : Gestion du disque dur interne et des disques externe connectés au NAS.
-- **System** : fonctions système de la Freebox,
+- **[[System]]** : fonctions système de la Freebox,
 - **User** : Utilisateurs : Permet de modifier les paramétres utilisateur du boîtier NAS.
 - **WiFi** : Fonctions permettant de paramétrer le réseau sans-fil.
 
