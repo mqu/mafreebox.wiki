@@ -12,3 +12,5 @@ phone.dect_registration_set(active) : Active ou désactive l'association de la b
 phone.dect_params_set(params) : Modifie les réglages d'enregistrement dect DECT 
 phone.dect_delete(id) : Supprime les associations de tous les satellites de la base DECT de la freebox. 
 ```
+**Méthode supplémentaire** :
+- Phone::logs() : extraction de l'historique des appels reçus et passés.
