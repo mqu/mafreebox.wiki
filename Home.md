@@ -33,6 +33,9 @@ L'interface d'administration permet de gérer les fonctions suivantes réparties
 - **User** : Utilisateurs : Permet de modifier les paramétres utilisateur du boîtier NAS.
 - **WiFi** : Fonctions permettant de paramétrer le réseau sans-fil.
 
+Modules supplémentaires :
+- **RRD** : extraction des graphes RRD (connexion ADSL, signal/bruit, download)
+
 Organisation du code :
 - la classe Mafreebox assure les services de base : login, execution des requêtes JSON,
 - les différentes sous-classes, par délégation implémentent les différents services.
