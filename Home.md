@@ -47,4 +47,4 @@ Organisation du code :
 - [documentation](https://github.com/mqu/mafreebox/tree/master/doc/api) originale embarquée sur le firmware de la Freebox au format HTML. Cette documentation cachée a au fil des évolutions du firmware été supprimée. Il conviendra de la convertir et de l'intégrer à ce Wiki (ou un autre).
 - la même [documentation](http://37.59.126.61/marc/github/mafreebox/doc/api/) sur un serveur Web permettant de lire plus simplement les pages au format HTML,
 - [documentation originale](http://www.freebox-v6.fr/wiki/index.php?title=API) concernant l'API Freebox.
-
+- l'api [SOAP](http://www.ovh.com/soapi/) du prestataire OVH, sans doute un modèle du genre.
