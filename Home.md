@@ -35,6 +35,7 @@ L'interface d'administration permet de gérer les fonctions suivantes réparties
 
 Modules supplémentaires :
 - **RRD** : extraction des graphes RRD (connexion ADSL, signal/bruit, download)
+- **FsUnix** : commandes Unix-like (mv, rm, cp, mirror, save).
 
 Organisation du code :
 - la classe Mafreebox assure les services de base : login, execution des requêtes JSON,
