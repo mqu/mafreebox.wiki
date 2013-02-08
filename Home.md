@@ -7,7 +7,7 @@ Il est aussi possible de rendre cette interface visible depuis l'Internet, ce qu
 
 Les fonctions de téléchargement sont régulièrement utilisées pour compenser le manque de débit des lignes ADSL qui sont particulièrement assymétrique : débit très faible en upload (remontée d'information). L'idée consiste a démarrer les transferts volumineux en pleine nuit, ce qui n'encombre pas la bande passante pendant la journée. Hormis l’asynchronisme du téléchargement, cette méthode ne présente que des avantages.
 
-L'API repose principalement sur le standard [JSON](http://fr.wikipedia.org/wiki/JavaScript_Object_Notation) et facilite le développement et l’interfaçage avec les langages de développement. Cette API peut évoluer au gré des évolutions du firmware de la Freebox. Mais jusqu'à maintenant il n'y a eu que peu d'évolutions bloquantes. Nous ne pourrons garantir une pérennité que dans la mesure du possible. Nul n'est tenu à l'impossible.
+L'API repose principalement sur le standard [JSON](http://fr.wikipedia.org/wiki/JavaScript_Object_Notation) et facilite le développement et l’interfaçage avec les langages de développement. Cette API peut changer au gré des évolutions du firmware de la Freebox avec la menace que certaines évolutions brisent la compatibilité des logiciels existants. Mais jusqu'à maintenant il n'y a eu que peu d'évolutions bloquantes. Nous ne pourrons garantir une pérennité que dans la mesure du possible. Dans le domaine du logiciel libre, nul n'est tenu à l'impossible.
 
 Cette Freebox est constituée de 2 boitiers :
 - un boitier d'accès à Internet (ADSL ou fibre). Il contient un disque dur de 250Go,
