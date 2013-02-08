@@ -14,3 +14,17 @@ phone.dect_delete(id) : Supprime les associations de tous les satellites de la b
 ```
 **Méthode supplémentaire** :
 - Phone::logs() : extraction de l'historique des appels reçus et passés.
+valeur retournée :
+
+```
+array:
+ - calls(array : log-record) : liste des appels passés.
+ - received(array : log-record) : liste des appels reçus
+```
+avec :
+
+log-record:
+- date : string : date et heure
+- name : phone number or name
+- number : phone-number
+- duration : durée ou appel manqué
