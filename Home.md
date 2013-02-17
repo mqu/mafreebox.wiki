@@ -49,5 +49,5 @@ Organisation du code :
 - la même [documentation](http://37.59.126.61/marc/github/mafreebox/doc/api/) sur un serveur Web permettant de lire plus simplement les pages au format HTML,
 - [documentation originale](http://www.freebox-v6.fr/wiki/index.php?title=API) concernant l'API Freebox.
 - l'api [SOAP](http://www.ovh.com/soapi/) du prestataire OVH, sans doute un modèle du genre.
-- l'API de la gestion de la [télécommande](http://dev.freebox.fr/sdk/) [blog](http://dev.freebox.fr/blog/?p=790) sur le même sujet,
+- l'API de la gestion de la [télécommande](http://dev.freebox.fr/sdk/) [blog](http://dev.freebox.fr/blog/?p=790) sur le même sujet, la même chose en [shell](http://ng.babeuk.net/index.php/2010/09/19/6-pilotez-votre-freebox-hd-avec-votre-shell) (bash)
 - autres API de la Freebox : http://www.freenews.fr/spip.php?article8202
