@@ -48,6 +48,8 @@ Organisation du code :
 - [documentation](https://github.com/mqu/mafreebox/tree/master/doc/api) originale embarquée sur le firmware de la Freebox au format HTML. Cette documentation cachée a au fil des évolutions du firmware été supprimée. Il conviendra de la convertir et de l'intégrer à ce Wiki (ou un autre).
 - la même [documentation](http://37.59.126.61/marc/github/mafreebox/doc/api/) sur un serveur Web permettant de lire plus simplement les pages au format HTML,
 - [documentation originale](http://www.freebox-v6.fr/wiki/index.php?title=API) concernant l'API Freebox.
-- l'api [SOAP](http://www.ovh.com/soapi/) du prestataire OVH, sans doute un modèle du genre.
 - l'API de la gestion de la [télécommande](http://dev.freebox.fr/sdk/) [blog](http://dev.freebox.fr/blog/?p=790) sur le même sujet, la même chose en [shell](http://ng.babeuk.net/index.php/2010/09/19/6-pilotez-votre-freebox-hd-avec-votre-shell) (bash)
 - autres API de la Freebox : http://www.freenews.fr/spip.php?article8202
+- l'API Json de la [seedbox](http://www.freebox-v6.fr/wiki/index.php?title=T%C3%A9l%C3%A9charger_des_fichiers_avec_la_SeedBox#Configurer_finement_la_SeedBox_gr.C3.A2ce_au_RPC) ; permet de piloter l'application "transmission".
+autre :
+- l'api [SOAP](http://www.ovh.com/soapi/) du prestataire OVH, sans doute un modèle du genre.
