@@ -55,3 +55,9 @@ Organisation du code :
 
 ### autre liens :
 - l'api [SOAP](http://www.ovh.com/soapi/) du prestataire OVH, sans doute un modèle du genre.
+
+### TODO:
+
+Ruby :
+
+- voir si l'API [mechanize](https://github.com/sparklemotion/mechanize) ne serait pas plus efficiente.
