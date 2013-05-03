@@ -1,7 +1,7 @@
 Vous voici sur la page d'accueil du Wiki : Mafreebox. Toute contribution en tout genre sera acceptée avec ma plus grande bénédiction. N'hésitez pas à cloner, github adore ça, ... moi aussi.
 
 ## Mais quezako:
-Mafreebox est une implémentation PHP de l'API JSON permettant l'accès à l'interface d'administration de la Freebox. Cette interface est accessible depuis votre domicile à l'adresse : <http://mafreebox.freebox.fr/> et permet de gérer les différents éléments de la Freebox V6, dite Freebox Révolution.
+Mafreebox est une implémentation PHP et Ruby de l'API JSON permettant l'accès à l'interface d'administration de la Freebox. Cette interface est accessible depuis votre domicile à l'adresse : <http://mafreebox.freebox.fr/> et permet de gérer les différents éléments de la Freebox V6, dite Freebox Révolution.
 
 Il est aussi possible de rendre cette interface visible depuis l'Internet, ce qui vous permettra de télé-administrer ou superviser votre Freebox depuis l'extérieur (machine virtuelle, cloud, ...). Généralement, l'interface sera visible avec votre adresse IP externe : http://<votre adresse IP>/
 
