@@ -7,7 +7,7 @@ Il est aussi possible de rendre cette interface visible depuis l'Internet, ce qu
 
 Les fonctions de téléchargement sont régulièrement utilisées pour compenser le manque de débit des lignes ADSL qui sont particulièrement assymétrique : débit très faible en upload (remontée d'information). L'idée consiste a démarrer les transferts volumineux en pleine nuit, ce qui n'encombre pas la bande passante pendant la journée. Hormis l’asynchronisme du téléchargement, cette méthode ne présente que des avantages.
 
-L'API repose principalement sur le standard [JSON](http://fr.wikipedia.org/wiki/JavaScript_Object_Notation) et facilite le développement et l’interfaçage avec les langages de développement. Cette API peut changer au gré des évolutions du firmware de la Freebox avec la menace que certaines évolutions brisent la compatibilité des logiciels existants. Mais jusqu'à maintenant il n'y a eu que peu d'évolutions bloquantes. Nous ne pourrons garantir une pérennité que dans la mesure du possible. Dans le domaine du logiciel libre, nul n'est tenu à l'impossible.
+L'API repose principalement sur le standard [JSON](https://fr.wikipedia.org/wiki/JavaScript_Object_Notation) et facilite le développement et l’interfaçage avec les langages de développement. Cette API peut changer au gré des évolutions du firmware de la Freebox avec la menace que certaines évolutions brisent la compatibilité des logiciels existants. Mais jusqu'à maintenant il n'y a eu que peu d'évolutions bloquantes. Nous ne pourrons garantir une pérennité que dans la mesure du possible. Dans le domaine du logiciel libre, nul n'est tenu à l'impossible.
 
 Cette Freebox est constituée de 2 boitiers :
 - un boitier d'accès à Internet (ADSL ou fibre). Il contient un disque dur de 250Go,
@@ -46,16 +46,15 @@ Organisation du code :
 
 ## Liens:
 - [documentation](https://github.com/mqu/mafreebox/tree/master/doc/api) originale embarquée sur le firmware de la Freebox au format HTML. Cette documentation cachée a au fil des évolutions du firmware été supprimée. Il conviendra de la convertir et de l'intégrer à ce Wiki (ou un autre).
-- la même [documentation](http://37.59.126.61/marc/github/mafreebox/doc/api/) sur un serveur Web permettant de lire plus simplement les pages au format HTML,
-- [documentation originale](http://www.freebox-v6.fr/wiki/index.php?title=API) concernant l'API Freebox.
-- l'API de la gestion de la [télécommande](http://dev.freebox.fr/sdk/) [blog](http://dev.freebox.fr/blog/?p=790) sur le même sujet, la même chose en [shell](http://ng.babeuk.net/index.php/2010/09/19/6-pilotez-votre-freebox-hd-avec-votre-shell) (bash)
-- autres API de la Freebox : http://www.freenews.fr/spip.php?article8202
-- [Transmission](http://www.transmissionbt.com/) est un client [Bittorent](http://fr.wikipedia.org/wiki/BitTorrent_%28protocole%29) permettant d'effectuer des téléchargement en P2P. La version actuelle est la 2.12. Une API [Json](http://www.siteduzero.com/forum/sujet/freebox-server-v6-transmission-remote-gui-desactiver-dht-26413) et [une autre](http://www.freebox-v6.fr/wiki/index.php?title=T%C3%A9l%C3%A9charger_des_fichiers_avec_la_SeedBox#Configurer_finement_la_SeedBox_gr.C3.A2ce_au_RPC) permet de gérer via requêtes RPC, le client Transmission. Une documentation [complète](https://trac.transmissionbt.com/wiki/rpc) est disponible sur le site de Transmission. Des implémentations existent dans différents langages dont php, [ruby](https://bugsplat.info/2010-11-27-using-the-transmission-rpc-interface-to-organize-torrents.html).
+- [documentation originale](https://www.freebox-v6.fr/wiki/index.php?title=API) concernant l'API Freebox.
+- l'API de la gestion de la [télécommande](https://dev.freebox.fr/sdk/) [blog](https://dev.freebox.fr/blog/?p=790) sur le même sujet, la même chose en [shell](http://ng.babeuk.net/index.php/2010/09/19/6-pilotez-votre-freebox-hd-avec-votre-shell) (bash)
+- autres API de la Freebox : [Freenews](https://www.freenews.fr/freenews-edition-nationale-299/freebox-9/nouveau-firmware-pour-la-freebox-hd-1-6-4-maj-8202)
+- [Transmission](https://transmissionbt.com/) est un client [Bittorent](https://fr.wikipedia.org/wiki/BitTorrent) permettant d'effectuer des téléchargement en P2P. La version actuelle est la 2.12. Une API [Json](https://openclassrooms.com/forum/sujet/freebox-server-v6-transmission-remote-gui-desactiver-dht-26413) et [une autre](https://www.freebox-v6.fr/wiki/index.php?title=T%C3%A9l%C3%A9charger_des_fichiers_avec_la_SeedBox#Configurer_finement_la_SeedBox_gr.C3.A2ce_au_RPC) permet de gérer via requêtes RPC, le client Transmission. Une documentation [complète](https://trac.transmissionbt.com/wiki/rpc) est disponible sur le site de Transmission. Des implémentations existent dans différents langages dont php, ruby.
 - petit [script](https://github.com/sputnick-dev/freebox_wifi_on-off) permettant d'activer le wifi de la freebox (perl + php).
 - scripts Python : https://github.com/cart0uche/pyfree ; fonctionnel en V2
 
 ### autre liens :
-- l'api [SOAP](http://www.ovh.com/soapi/) du prestataire OVH, sans doute un modèle du genre.
+- l'api [SOAP](https://www.ovh.com/soapi/) du prestataire OVH, sans doute un modèle du genre.
 
 ## TODO:
 
